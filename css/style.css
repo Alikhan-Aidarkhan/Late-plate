@@ -257,8 +257,10 @@ img {
     height: 200px;
   }
 
+  /* on a phone the badge moves to the left, so it doesn't cover the sign */
   .hero-badge {
-    width: 120px;
+    float: left;
+    width: 100px;
   }
 
   /* two photos per row instead of three */
